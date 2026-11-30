@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Todo Hive App
 
@@ -18,3 +19,6 @@ A simple Todo application built with Flutter and Hive local NoSQL storage.
 - Flutter
 - Dart
 - Hive Local Database
+=======
+# TODO
+>>>>>>> origin/main

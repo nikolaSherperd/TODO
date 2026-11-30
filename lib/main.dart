@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'theme.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'todo_page.dart';
 
@@ -20,9 +21,9 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Todo App',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
+      theme: ThemeData.light(),
+      darkTheme: darkTheme,
+      themeMode: ThemeMode.dark,
       home: const TodoPage(),
     );
   }
