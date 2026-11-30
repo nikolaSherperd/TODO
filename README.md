@@ -1,17 +1,20 @@
-# todo_hive_app
 
-A new Flutter project.
+# Todo Hive App
 
-## Getting Started
+A simple Todo application built with Flutter and Hive local NoSQL storage.
 
-This project is a starting point for a Flutter application.
+## Features
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Save tasks locally using Hive
+- Tasks remain saved after restarting the app
 
-A few resources to get you started if this is your first Flutter project:
+## App Screenshot
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Todo App Screenshot](todo_app_screenshot.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+- Flutter
+- Dart
+- Hive Local Database
