@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 # Todo Hive App
 
